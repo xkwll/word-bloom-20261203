@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Bloom — chain words, grow the garden</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🌸 WORD BLOOM</div>
+  <div class="topstats"><span id="round-label">Round 1 of 6</span><span class="score">Score <strong id="score">0</strong></span><span id="tries">3 tries left</span></div>
+</header>
+<p id="status" class="sr-only" role="status" aria-live="polite"></p>
+
+<section id="panel-start" class="panel">
+  <h1>🌸 WORD BLOOM</h1>
+  <p class="tagline">Chain words together — and grow a garden, one flower per word.</p>
+  <div class="howto">
+    <h2>HOW TO PLAY</h2>
+    <ol>
+      <li><strong>Read the clue.</strong> It hides one word in the letter bed.</li>
+      <li><strong>Build the word</strong> by clicking letter tiles, or typing its letters.</li>
+      <li><strong>Submit</strong> with Enter or the Submit button. A garden word scores 10 points a letter; the hidden word earns +25 more.</li>
+    </ol>
+    <p class="twist"><strong>THE TWIST — THE CHAIN:</strong> every word must start with the last letter of the word before it. Find APPLE, and the next word must start with E. Each word found plants a flower on the chain. Six rounds, three tries a round.</p>
+    <p class="controls"><strong>CONTROLS:</strong> mouse — click tiles and buttons &nbsp;·&nbsp; keyboard — type letters, Enter submits, Backspace undoes, Esc clears.</p>
+  </div>
+  <button id="btn-start" class="big" type="button">▶ Start growing — press Enter</button>
+</section>
+
+<section id="panel-play" class="panel" hidden>
+  <p id="chain-note" class="chain-note"></p>
+  <div id="chain-strip" class="chain-strip"></div>
+  <p class="clue-label">CLUE</p>
+  <p id="clue" class="clue"></p>
+  <div id="tiles" class="tiles"></div>
+  <p class="word-label">YOUR WORD</p>
+  <p id="current-word" class="current-word">—</p>
+  <p id="message" class="message info"></p>
+  <div class="actions">
+    <button id="btn-submit" class="big" type="button">Submit ⏎</button>
+    <button id="btn-clear" type="button">Clear (Esc)</button>
+    <button id="btn-hint" type="button">Hint (−10)</button>
+  </div>
+</section>
+
+<section id="panel-end" class="panel" hidden>
+  <h1>🌸 GARDEN COMPLETE!</h1>
+  <p class="final">Final score: <strong id="final-score">0</strong></p>
+  <p class="chain-label">YOUR CHAIN</p>
+  <p id="final-chain" class="final-chain"></p>
+  <p class="best">Longest bloom: <strong id="best-word">—</strong></p>
+  <p class="tagline">Every word started with the last letter of the one before it.</p>
+  <button id="btn-again" class="big" type="button">↻ Play again — press Enter</button>
+</section>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

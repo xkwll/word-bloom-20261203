@@ -1,0 +1,66 @@
+/* Word Bloom's look: cream paper, garden green, letters big enough to
+   read at a glance in a small screenshot. No web fonts, no images. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  background: #fdf6e3;
+  color: #243024;
+  min-height: 100vh;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  background: #2e7d32; color: #fff; padding: 12px 22px; font-size: 20px;
+}
+.brand { font-weight: 800; letter-spacing: 1px; }
+.topstats { display: flex; gap: 26px; }
+.topstats .score strong { font-size: 24px; }
+.panel { max-width: 1060px; margin: 0 auto; padding: 26px 30px 40px; text-align: center; }
+h1 { font-size: 62px; margin: 10px 0 6px; color: #2e7d32; letter-spacing: 1px; }
+.tagline { font-size: 26px; margin: 6px 0 22px; }
+.howto {
+  text-align: left; background: #fff; border: 3px solid #2e7d32;
+  border-radius: 16px; padding: 18px 28px; font-size: 22px; line-height: 1.45;
+}
+.howto h2 { margin: 0 0 8px; font-size: 26px; color: #2e7d32; }
+.howto ol { margin: 0 0 12px; padding-left: 30px; }
+.twist { background: #e8f5e9; border-radius: 10px; padding: 12px 14px; margin: 10px 0; }
+.controls { font-size: 20px; margin: 8px 0 0; }
+button {
+  font-family: inherit; font-size: 22px; cursor: pointer;
+  border: 3px solid #2e7d32; border-radius: 12px; background: #fff;
+  color: #2e7d32; padding: 12px 22px; font-weight: 700;
+}
+button:hover { background: #e8f5e9; }
+button:disabled { opacity: 0.45; cursor: default; }
+button.big { background: #2e7d32; color: #fff; font-size: 26px; padding: 15px 30px; margin-top: 22px; }
+button.big:hover { background: #1b5e20; }
+.chain-note { font-size: 22px; font-weight: 700; color: #6a1b9a; margin: 4px 0 10px; }
+.chain-strip { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; min-height: 44px; margin-bottom: 8px; }
+.chain-chip { background: #fff; border: 2px solid #81c784; border-radius: 999px; padding: 6px 14px; font-size: 20px; font-weight: 700; }
+.chain-empty { font-size: 20px; color: #6d7a6d; }
+.clue-label, .word-label, .chain-label { font-size: 18px; letter-spacing: 3px; color: #6d7a6d; margin: 10px 0 0; font-weight: 700; }
+.clue { font-size: 32px; font-weight: 700; margin: 4px 0 14px; }
+.tiles { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 6px 0 12px; }
+.tile {
+  width: 74px; height: 74px; font-size: 38px; font-weight: 800;
+  border-radius: 14px; border: 3px solid #2e7d32; background: #fff8e1;
+  color: #243024; padding: 0;
+}
+.tile:hover { background: #ffecb3; }
+.tile.used { opacity: 0.35; }
+.current-word { font-size: 52px; font-weight: 800; letter-spacing: 8px; margin: 2px 0 8px; min-height: 62px; color: #1b5e20; }
+.message { font-size: 24px; font-weight: 700; min-height: 34px; margin: 6px 0 12px; }
+.message.good { color: #2e7d32; }
+.message.bad { color: #c62828; }
+.message.info { color: #37474f; }
+.actions { display: flex; gap: 14px; justify-content: center; }
+.actions button.big { margin-top: 0; }
+.final { font-size: 40px; margin: 8px 0; }
+.final strong { color: #2e7d32; }
+.final-chain { font-size: 30px; font-weight: 700; margin: 4px 0 10px; line-height: 1.4; }
+.best { font-size: 24px; }
